@@ -6,7 +6,7 @@ This project was created as part of a data visualization assignment using Tablea
 ## Tableau Public Dashboard
 Click the link below to view the published dashboard on Tableau Public:
 
-➡️ **https://public.tableau.com/app/profile/johnathan.orizaba/viz/DataVisualizationwithTableauProject4Sprint4/PART1SubCategoryRegion?publish=yes**
+➡️ **https://public.tableau.com/app/profile/johnathan.orizaba/viz/DataVisualizationwithTableauProject_17648865270510/SumofProfitbrokendownbyRegionvs_Sub-Category?publish=yes**
 
 ## Tools Used
 - Tableau Public
